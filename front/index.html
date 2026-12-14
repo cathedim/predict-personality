@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Predicting your personality</title>
+        
+        <link rel="icon" type="image/gif/png" href="img/icon.png">
+        <link rel="stylesheet" href="styles/style.css">
+    </head>
+    
+    <body>
+        <div id="header">
+            <img src="img/character.png">
+            <h1>Are you an extrovert or an introvert?</h1>
+        </div>
+        <div id="form">
+            <form id="form-predict">
+                <label for="nome">Time spent alone</label>
+                <br><input type="number" id="time-spent-alone" name="time-spent-alone">
+                <br><br><label for="stage-fear">Stage fear</label>
+                <br><select id="stage-fear" name="stage-fear">
+                    <option value="" disabled selected>Pick one...</option>
+                    <option value="0">No</option>
+                    <option value="1">Yes</option>
+                </select>
+                <br><br><label for="social-event-attendance">Social event attendance</label>
+                <br><input type="number" id="social-event-attendance" name="social-event-attendance">
+                <br><br><label for="going-outside">Going outside</label>
+                <br><input type="number" id="going-outside" name="going-outside">
+                <br><br><label for="drained-after-socializing">Drained after socializing</label>
+                <br><select id="drained-after-socializing" name="drained-after-socializing">
+                    <option value="" disabled selected>Pick one...</option>
+                    <option value="0">No</option>
+                    <option value="1">Yes</option>
+                </select>
+                <br><br><label for="friends-circle-size">Friends circle size</label>
+                <br><input type="number" id="friends-circle-size" name="friends-circle-size">
+                <br><br><label for="post-frequency">Post frequency</label>
+                <br><input type="number" id="post-frequency" name="post-frequency">
+                <br><br><input type="submit" class="btn-form" value="Predict">
+            </form> 
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

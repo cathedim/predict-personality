@@ -1,0 +1,42 @@
+body {
+    background-color: #eee6d7;
+}
+
+label {
+    font-size: large;
+}
+
+input {
+    border-radius: 5px;
+}
+
+select {
+    border-radius: 5px;
+}
+
+#header img {
+  float: left;
+  width: 100px;
+  height: 100px;
+}
+
+#header h1 {
+  position: relative;
+  top: 18px;
+  left: 10px;
+}
+
+#form {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    right: 50%;
+    margin-top: -50px;
+    margin-left: -50px;
+    width: 300px;
+    height: 500px;
+    background-color: #6a7e59;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
