@@ -17,28 +17,56 @@
         </div>
         <div id="form">
             <form id="form-predict">
-                <label for="nome">Time spent alone</label>
-                <br><input type="number" id="time-spent-alone" name="time-spent-alone">
+                <label for="time-spent-alone">Time spent alone </label>
+                <div class="help">
+                    <img class="icon-help" src="img/help.png">
+                    <p class="text-help">Hours spent alone daily (0–11)</p>
+                </div>
+                <br><input type="number" id="time-spent-alone" name="time-spent-alone" min="0" max="11">
                 <br><br><label for="stage-fear">Stage fear</label>
+                <div class="help">
+                    <img class="icon-help" src="img/help.png">
+                    <p class="text-help">Presence of stage fright (Yes/No)</p>
+                </div>
                 <br><select id="stage-fear" name="stage-fear">
                     <option value="" disabled selected>Pick one...</option>
                     <option value="0">No</option>
                     <option value="1">Yes</option>
                 </select>
                 <br><br><label for="social-event-attendance">Social event attendance</label>
-                <br><input type="number" id="social-event-attendance" name="social-event-attendance">
+                <div class="help">
+                    <img class="icon-help" src="img/help.png">
+                    <p class="text-help">Frequency of social events (0–10)</p>
+                </div>
+                <br><input type="number" id="social-event-attendance" name="social-event-attendance" min="0" max="10">
                 <br><br><label for="going-outside">Going outside</label>
-                <br><input type="number" id="going-outside" name="going-outside">
+                <div class="help">
+                    <img class="icon-help" src="img/help.png">
+                    <p class="text-help">Frequency of going outside (0–7)</p>
+                </div>
+                <br><input type="number" id="going-outside" name="going-outside" min="0" max="7">
                 <br><br><label for="drained-after-socializing">Drained after socializing</label>
+                <div class="help">
+                    <img class="icon-help" src="img/help.png">
+                    <p class="text-help">Feeling drained after socializing (Yes/No)</p>
+                </div>
                 <br><select id="drained-after-socializing" name="drained-after-socializing">
                     <option value="" disabled selected>Pick one...</option>
                     <option value="0">No</option>
                     <option value="1">Yes</option>
                 </select>
                 <br><br><label for="friends-circle-size">Friends circle size</label>
-                <br><input type="number" id="friends-circle-size" name="friends-circle-size">
+                <div class="help">
+                    <img class="icon-help" src="img/help.png">
+                    <p class="text-help">Number of close friends (0–15)</p>
+                </div>
+                <br><input type="number" id="friends-circle-size" name="friends-circle-size" min="0" max="15">
                 <br><br><label for="post-frequency">Post frequency</label>
-                <br><input type="number" id="post-frequency" name="post-frequency">
+                <div class="help">
+                    <img class="icon-help" src="img/help.png">
+                    <p class="text-help">Social media post frequency (0–10)</p>
+                </div>
+                <br><input type="number" id="post-frequency" name="post-frequency" min="0" max="10">
                 <br><br><input type="submit" class="btn-form" value="Predict">
             </form> 
         </div>

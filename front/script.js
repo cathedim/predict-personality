@@ -24,5 +24,5 @@ async function predict_personality(data) {
       console.error('Error: ', error);
     });
     
-    alert("Personality: "+resp.personality);
+    alert("You're an "+resp.personality+"!");
 }

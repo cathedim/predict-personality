@@ -1,15 +1,10 @@
 import pickle
 
 class Pipeline:
-    
     def __init__(self):
-        """Inicializa o pipeline"""
         self.pipeline = None
     
-    def carrega_pipeline(self, path):
-        """Carregamos o pipeline construído durante a fase de treinamento
-        """
-        
+    def loads_pipeline(self, path):
         with open(path, 'rb') as file:
              self.pipeline = pickle.load(file)
         return self.pipeline
