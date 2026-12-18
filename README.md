@@ -23,3 +23,9 @@ To run the app, use the following command (from the api folder):
 
 Open the **/front/index.html** file on your browser.
 Alternatively, you may also access the Swagger through [http://localhost:5000](http://localhost:5000).
+
+## Running the tests
+
+To run the tests, use the following command:
+
+### `pytest -v tests.py`
