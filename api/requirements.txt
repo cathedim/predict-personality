@@ -2,7 +2,7 @@ Flask
 Flask-Cors
 flask-openapi3
 flask-openapi3[swagger]
-scikit-learn
+scikit-learn=1.9.1
 pandas
 numpy
 pytest
