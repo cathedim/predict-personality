@@ -30,6 +30,7 @@ import pandas as pd
 import numpy as np
 import pickle
 import matplotlib.pyplot as plt
+import os
 from sklearn.preprocessing import StandardScaler
 from sklearn.preprocessing import MinMaxScaler
 from sklearn.model_selection import train_test_split
@@ -225,6 +226,7 @@ print(accuracy_score(y_test, predictions))
 
 """## 6. Salvando os arquivos"""
 
+for p in ['../models', '../scalers', '../pipelines', '../data']: os.makedirs(p, exist_ok=True)
 model_filename = 'rf_personality_classifier.pkl'
 with open("../models/"+model_filename, 'wb') as file:
     pickle.dump(model, file)
