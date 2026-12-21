@@ -266,3 +266,15 @@ print(rescaledEntradaX)
 # Predição de classes dos dados de entrada
 saidas = model.predict(rescaledEntradaX)
 print(saidas)
+
+"""## 8. Conclusão
+
+- Sem ajuste, os modelos KNN, Naive Bayes e SVM ficaram em torno de 93% a 94% de acurácia na validação cruzada, já a Árvore ficou em 87%.
+- A padronização e a normalização praticamente não alteraram a Árvore e o Naive Bayes, enquanto o KNN teve uma diferença no desvio padrão.
+- A otimização teve maior efeito na Árvore, seguido dos 4 algoritmos empatados.
+
+Pontos de atenção:
+- Existem ambivertidos, então os dados poderiam tratar disso também.
+
+#### Em conclusão, foi construído um pipeline completo de classificação que compara 4 algoritmos. O modelo final foi exportado como um único pipeline.
+"""
